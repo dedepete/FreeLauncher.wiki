@@ -2,6 +2,13 @@
 # Welcome to the FreeLauncher wiki!
 Though this one is still in development, I'll try to describe some launcher's main tricks and features here. ¯\\\_(ツ)\_/¯  
 ### Introduction:
+
+### How-To:
+
+### Contribution:
+
+Unfinished:
+### Introduction:
 * About
 * More Screenshots
 * Downloads  
