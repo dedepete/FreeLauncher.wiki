@@ -1,1 +1,1 @@
-:gb: :ru:
+[:gb:](https://github.com/dedepete/FreeLauncher/wiki/Home) [:ru:](https://github.com/dedepete/FreeLauncher/wiki/Главная)
