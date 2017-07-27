@@ -1,5 +1,5 @@
 Main Mod        | Minecraft Forge                                         | LiteLoader         | OptiFine |
 ----------------|---------------------------------------------------------|-----------------|--------------------|
-**Minecraft Forge** | [<p align="center">Install Minecraft Forge</p>](https://github.com/dedepete/FreeLauncher/wiki/How-to-install-Minecraft-Forge)           |-----------------|<p align="center">Install Minecraft Forge + OptiFine</p>|
+**Minecraft Forge** | [<p align="center">Install Minecraft Forge</p>](https://github.com/dedepete/FreeLauncher/wiki/How-to-install-Minecraft-Forge)           |-----------------|[<p align="center">Install Minecraft Forge + OptiFine</p>](https://github.com/dedepete/FreeLauncher/wiki/How-to-install-OptiFine#method-2-installing-optifine-as-a-mod-for-minecraft-forge)|
 **LiteLoader**      | <p align="center">_everything above_<br>+ LiteLoader</p>|[<p align="center">Install LiteLoader</p>](https://github.com/dedepete/FreeLauncher/wiki/How-to-install-LiteLoader)| <p align="center">Install LiteLoader + OptiFine</p>|
 **OptiFine**        | <p align="center">_everything above_<br>+ OptiFine</p>  |<p align="center">_everything above_<br>+ OptiFine</p>|[<p align="center">Install OptiFine</p>](https://github.com/dedepete/FreeLauncher/wiki/How-to-install-OptiFine)
