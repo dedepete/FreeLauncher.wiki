@@ -10,7 +10,7 @@ Though this one is still in development, I'll try to describe some launcher's ma
 * [Install mods](https://github.com/dedepete/FreeLauncher/wiki/How-to-install-mods)
   * [Minecraft Forge](https://github.com/dedepete/FreeLauncher/wiki/How-to-install-Minecraft-Forge)
   * [LiteLoader](https://github.com/dedepete/FreeLauncher/wiki/How-to-install-LiteLoader)
-  * OptiFine
+  * [OptiFine](https://github.com/dedepete/FreeLauncher/wiki/How-to-install-OptiFine)
 * Make portable client (Unfinished)
   * Make portable client (NOGUI) (Unfinished)  
 ### Contribution:
