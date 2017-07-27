@@ -4,7 +4,7 @@
 * Downloads  
 ### How-To:
 * Change language
-* Install mods  
+* [Install mods](https://github.com/dedepete/FreeLauncher/wiki/How-to-install-mods)
   * Minecraft Forge
   * LiteLoader
   * OptiFine
