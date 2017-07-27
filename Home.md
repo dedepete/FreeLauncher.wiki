@@ -7,8 +7,12 @@ Though this one is still in development, I'll try to describe some launcher's ma
 * Downloads (Unfinished)  
 ### How-To:
 * Change language (Unfinished)
+* Install mods
+  * Minecraft Forge
+  * LiteLoader
+  * OptiFine
 * Make portable client (Unfinished)
-* Make portable client (NOGUI) (Unfinished)  
+  * Make portable client (NOGUI) (Unfinished)  
 ### Contribution:
 * Issues (Unfinished)
 * Pull-Requests (Unfinished)
