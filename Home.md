@@ -9,7 +9,7 @@ Though this one is still in development, I'll try to describe some launcher's ma
 * Change language (Unfinished)
 * [Install mods](https://github.com/dedepete/FreeLauncher/wiki/How-to-install-mods)
   * [Minecraft Forge](https://github.com/dedepete/FreeLauncher/wiki/How-to-install-Minecraft-Forge)
-  * LiteLoader
+  * [LiteLoader](https://github.com/dedepete/FreeLauncher/wiki/How-to-install-LiteLoader)
   * OptiFine
 * Make portable client (Unfinished)
   * Make portable client (NOGUI) (Unfinished)  
