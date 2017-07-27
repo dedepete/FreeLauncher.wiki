@@ -1,6 +1,6 @@
 ### Introduction:
 * About
-* More Screenshots
+  * More Screenshots
 * Downloads  
 ### How-To:
 * Change language
@@ -9,7 +9,7 @@
   * LiteLoader
   * OptiFine
 * Make portable client
-* Make portable client (NOGUI)  
+  * Make portable client (NOGUI)  
 ### Contribution:
 * Issues
 * Pull-Requests
