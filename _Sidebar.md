@@ -1,3 +1,5 @@
+## [Home](https://github.com/dedepete/FreeLauncher/wiki/Home)
+
 ### Introduction:
 * About
   * More Screenshots
