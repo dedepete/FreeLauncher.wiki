@@ -5,7 +5,7 @@
 ### How-To:
 * Change language
 * [Install mods](https://github.com/dedepete/FreeLauncher/wiki/How-to-install-mods)
-  * Minecraft Forge
+  * [Minecraft Forge](https://github.com/dedepete/FreeLauncher/wiki/How-to-install-Minecraft-Forge)
   * LiteLoader
   * OptiFine
 * Make portable client
