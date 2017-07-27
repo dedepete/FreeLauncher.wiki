@@ -1,6 +1,6 @@
 # Instruction.
 
-0. Head to FreeLauncher and do a first run of the version you want to install Minecraft Forge for.
+0. Head to FreeLauncher and do a first run of the version you want to install LiteLoader for.
 1. Head to http://www.liteloader.com/download.  
 2. Download an installer of prefered version.  
 3. Launch the installation. Wait until installer finishes installing LiteLoader.  
